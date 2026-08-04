@@ -3,28 +3,28 @@ name = "rave-training"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = "==3.10.*"
+requires-python = "==3.9.*"
 dependencies = [
     "acids-rave>=2.3.1",
     "idna>=3.18",
     "numpy>=1.19.5",
     "setuptools==81.0.0",
     "torch>=2.7.1",
-    "torchaudio>=2.8.0",
+    "torchaudio<=2.8.*",
 ]
 
 [[tool.uv.index]]
-name = "pytorch-cu130"
-url = "https://download.pytorch.org/whl/cu130"
+name = "pytorch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
 explicit = true
 
 [tool.uv.sources]
 torch = [
-  { index = "pytorch-cu130", marker = "sys_platform == 'linux'" },
+  { index = "pytorch-cu118", marker = "sys_platform == 'linux'" },
 ]
 torchvision = [
-  { index = "pytorch-cu130", marker = "sys_platform == 'linux'" },
+  { index = "pytorch-cu118", marker = "sys_platform == 'linux'" },
 ]
 torchaudio = [
-  { index = "pytorch-cu130", marker = "sys_platform == 'linux'" },
+  { index = "pytorch-cu118", marker = "sys_platform == 'linux'" },
 ]
